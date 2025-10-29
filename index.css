@@ -1,0 +1,54 @@
+body {
+    background-image: url("/sheepBg.png");
+    background-size: cover;
+    font-family: Roboto;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+}
+
+.wrapper {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: cornflowerblue;
+    -webkit-text-stroke: 2px white;
+}
+
+button {
+    border: solid black 2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    max-width: 350px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: skyblue;
+}
+
+#save-btn {
+    background: mediumaquamarine;
+}
+
+p {
+    font-size: x-large;
+    font-weight: bolder;
+    color: aliceblue;
+    -webkit-text-stroke: 0.5px mediumaquamarine;
+}
